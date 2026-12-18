@@ -1,0 +1,151 @@
+[
+  {
+    "slug": "dr-meera-kulkarni",
+    "name": "Dr. Meera Kulkarni",
+    "role": "Founder · Prosthodontist & Implantologist",
+    "quals": "BDS, MDS (Prosthodontics), Bharati Vidyapeeth",
+    "years": 17,
+    "photo": "/static/img/doctors/dr-meera-kulkarni.jpg",
+    "photo_alt": "Portrait of Dr. Meera Kulkarni, founder and prosthodontist at BrightSmile",
+    "branches": [
+      "koregaon-park"
+    ],
+    "services": [
+      "dental-implants",
+      "teeth-whitening"
+    ],
+    "bio": [
+      "Meera opened BrightSmile in a two-chair clinic on Lane 6 in 2009 with one rule: nobody gets rushed. She still sees patients four days a week and plans every implant case in the practice.",
+      "Outside the clinic she teaches prosthodontics part-time and is slowly learning the sitar."
+    ],
+    "languages": [
+      "English",
+      "Marathi",
+      "Hindi"
+    ]
+  },
+  {
+    "slug": "dr-arjun-deshpande",
+    "name": "Dr. Arjun Deshpande",
+    "role": "Endodontist",
+    "quals": "BDS, MDS (Conservative Dentistry & Endodontics)",
+    "years": 11,
+    "photo": "/static/img/doctors/dr-arjun-deshpande.jpg",
+    "photo_alt": "Portrait of Dr. Arjun Deshpande, endodontist at BrightSmile",
+    "branches": [
+      "baner"
+    ],
+    "services": [
+      "root-canal-treatment"
+    ],
+    "bio": [
+      "Arjun does root canals and very little else, which is exactly why patients get referred to him. He was one of the first in Pune to work entirely under a microscope.",
+      "He will happily explain your X-ray for as long as you want."
+    ],
+    "languages": [
+      "English",
+      "Marathi",
+      "Hindi"
+    ]
+  },
+  {
+    "slug": "dr-ananya-rao",
+    "name": "Dr. Ananya Rao",
+    "role": "Orthodontist",
+    "quals": "BDS, MDS (Orthodontics), Manipal",
+    "years": 9,
+    "photo": "/static/img/doctors/dr-ananya-rao.jpg",
+    "photo_alt": "Portrait of Dr. Ananya Rao, orthodontist at BrightSmile",
+    "branches": [
+      "koregaon-park",
+      "kothrud"
+    ],
+    "services": [
+      "clear-aligners"
+    ],
+    "bio": [
+      "Ananya treats crowding, gaps and bite problems with aligners and braces, and is blunt about which one your case actually needs.",
+      "She splits her week between Koregaon Park and Kothrud."
+    ],
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  {
+    "slug": "dr-farah-sheikh",
+    "name": "Dr. Farah Sheikh",
+    "role": "Paediatric Dentist",
+    "quals": "BDS, MDS (Paediatric & Preventive Dentistry)",
+    "years": 8,
+    "photo": "/static/img/doctors/dr-farah-sheikh.jpg",
+    "photo_alt": "Portrait of Dr. Farah Sheikh, paediatric dentist at BrightSmile",
+    "branches": [
+      "kothrud"
+    ],
+    "services": [
+      "childrens-dentistry"
+    ],
+    "bio": [
+      "Farah has a drawer of stickers, a puppet crocodile with excellent teeth, and the patience to do a first visit in three instalments.",
+      "Parents of nervous children travel across the city to see her."
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Marathi"
+    ]
+  },
+  {
+    "slug": "dr-rohan-joshi",
+    "name": "Dr. Rohan Joshi",
+    "role": "Oral & Maxillofacial Surgeon",
+    "quals": "BDS, MDS (Oral & Maxillofacial Surgery)",
+    "years": 12,
+    "photo": "/static/img/doctors/dr-rohan-joshi.jpg",
+    "photo_alt": "Portrait of Dr. Rohan Joshi, oral surgeon at BrightSmile",
+    "branches": [
+      "baner"
+    ],
+    "services": [
+      "wisdom-tooth-removal",
+      "dental-implants"
+    ],
+    "bio": [
+      "Rohan handles surgical extractions, bone grafts and complex implant placements at our Baner branch.",
+      "He trained at a trauma centre, so a difficult wisdom tooth does not worry him."
+    ],
+    "languages": [
+      "English",
+      "Marathi"
+    ]
+  },
+  {
+    "slug": "dr-sneha-patil",
+    "name": "Dr. Sneha Patil",
+    "role": "Periodontist",
+    "quals": "BDS, MDS (Periodontology)",
+    "years": 7,
+    "photo": "/static/img/doctors/dr-sneha-patil.jpg",
+    "photo_alt": "Portrait of Dr. Sneha Patil, periodontist at BrightSmile",
+    "branches": [
+      "kothrud",
+      "koregaon-park"
+    ],
+    "services": [
+      "gum-treatment",
+      "dental-checkup-and-cleaning"
+    ],
+    "bio": [
+      "Sneha looks after gums: deep cleaning, gum disease management and the long maintenance plans that keep teeth in place for decades.",
+      "She is quietly obsessed with interdental brushes and will show you how to use them."
+    ],
+    "languages": [
+      "English",
+      "Marathi",
+      "Hindi"
+    ]
+  }
+]

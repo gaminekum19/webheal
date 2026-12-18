@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail">
+  <header class="page-head"><h1>{{ page.h1 }}</h1></header>
+  <div class="prose">{{ page.body|safe }}</div>
+  <p><a class="btn" href="/book">Book a visit</a> <a class="link-arrow" href="/contact">Ask a question</a></p>
+</article>
+{% endblock %}

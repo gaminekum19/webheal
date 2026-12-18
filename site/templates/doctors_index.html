@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head"><p class="eyebrow">Dentists</p><h1>The people you'll actually see</h1>
+<p class="lede">Each of our dentists has a postgraduate speciality and spends most of their week doing it.</p></header>
+<div class="card-grid three">
+  {% for d in doctors %}
+  <a class="card doc-card" href="/doctors/{{ d.slug }}">
+    <img src="{{ d.photo }}" alt="{{ d.photo_alt }}" width="600" height="600" loading="lazy">
+    <h2>{{ d.name }}</h2><p class="role">{{ d.role }}</p><p>{{ d.years }} years · {{ d.languages|join(', ') }}</p>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="detail"><header class="page-head"><h1>Thanks, we've got your request</h1>
+<p class="lede">Reference #{{ ref }} · {{ b.name }} · {{ day }} at {{ slot }}</p></header>
+<p>Someone from our {{ b.name }} front desk will call you within two working hours to confirm. Need to change something? Call <a href="tel:{{ b.phone_href }}">{{ b.phone }}</a>.</p>
+<p><a class="link-arrow" href="/">Back to the home page</a></p></section>
+{% endblock %}

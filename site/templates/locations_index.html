@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head"><p class="eyebrow">Clinics</p><h1>Three clinics across Pune</h1></header>
+<div class="card-grid three">
+  {% for b in branches %}
+  <a class="card" href="/locations/{{ b.slug }}">
+    <img src="{{ b.image }}" alt="{{ b.image_alt }}" width="800" height="560" loading="lazy">
+    <h2>{{ b.name }}</h2><p>{{ b.address }}</p><p class="muted">{{ b.landmark }}</p>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

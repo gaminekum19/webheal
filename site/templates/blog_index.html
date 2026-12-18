@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head"><p class="eyebrow">Notes</p><h1>Notes from the chair</h1><p class="lede">Short, plain-language answers to the questions we hear most.</p></header>
+<div class="post-list">
+  {% for p in posts %}
+  <a class="post-row" href="/blog/{{ p.slug }}">
+    <img src="{{ p.image }}" alt="{{ p.image_alt }}" width="800" height="560" loading="lazy">
+    <div><p class="muted">{{ p.date|nicedate }}</p><h2>{{ p.title }}</h2><p>{{ p.excerpt }}</p></div>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

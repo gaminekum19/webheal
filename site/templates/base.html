@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ seo.title }}</title>
+  <meta name="description" content="{{ seo.description }}">
+  {% if seo.url %}<link rel="canonical" href="{{ seo.url }}">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ clinic.name }}">
+  <meta property="og:title" content="{{ seo.title }}">
+  <meta property="og:description" content="{{ seo.description }}">
+  {% if seo.image %}<meta property="og:image" content="{{ seo.image }}">{% endif %}
+  <link rel="icon" href="/static/img/favicon.png">
+  <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <span>{{ clinic.tagline }}</span>
+    <span>Toothache or broken tooth? <a href="/emergency-care">Emergency care</a> · <a href="tel:{{ clinic.phone_href }}">{{ clinic.phone }}</a></span>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="{{ clinic.name }} home">
+      <img src="/static/img/logo.png" alt="" width="40" height="40">
+      <span class="brand-name">BrightSmile<small>Dental Clinic · Pune</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/services">Treatments</a>
+      <a href="/doctors">Dentists</a>
+      <a href="/locations">Clinics</a>
+      <a href="/blog">Notes</a>
+      <a href="/about">About</a>
+      <a class="btn btn-small" href="/book">Book a visit</a>
+    </nav>
+  </header>
+
+  <main id="main">{% block content %}{% endblock %}</main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">BrightSmile Dental Clinic</p>
+        <p>{{ clinic.tagline }}.<br>Koregaon Park · Baner · Kothrud</p>
+      </div>
+      <div>
+        <p class="footer-h">Visit</p>
+        <a href="/locations/koregaon-park">Koregaon Park</a><br>
+        <a href="/locations/baner">Baner</a><br>
+        <a href="/locations/kothrud">Kothrud</a>
+      </div>
+      <div>
+        <p class="footer-h">Patients</p>
+        <a href="/book">Book an appointment</a><br>
+        <a href="/emergency-care">Emergency care</a><br>
+        <a href="/payments-and-insurance">Payments &amp; insurance</a><br>
+        <a href="/contact">Contact</a>
+      </div>
+      <div>
+        <p class="footer-h">Talk to us</p>
+        <a href="tel:{{ clinic.phone_href }}">{{ clinic.phone }}</a><br>
+        <a href="mailto:{{ clinic.email }}">{{ clinic.email }}</a>
+      </div>
+    </div>
+    <p class="fineprint">© {{ year }} BrightSmile Dental Clinic LLP, Pune. Prices shown are starting prices and include GST where applicable.</p>
+  </footer>
+  {% if features.whatsapp_button %}
+  <a class="whatsapp" href="https://wa.me/{{ clinic.whatsapp_href }}" aria-label="Message us on WhatsApp">WhatsApp us</a>
+  {% endif %}
+  <script src="/static/js/site.js" defer></script>
+  {% block scripts %}{% endblock %}
+  <a class="webheal-badge" href="http://127.0.0.1:5056" target="_blank" rel="noopener" title="See what the self-healing agent found and fixed on this site">
+    <span class="webheal-dot"></span>WebHeal
+  </a>
+</body>
+</html>

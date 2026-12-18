@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block body_class %}page-home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Three clinics in Pune · since 2009</p>
+    <h1>Dentistry that takes its time.</h1>
+    <p class="lede">Forty-five minute check-ups, written treatment plans with prices, and specialists who do one thing well. No rushing, no upselling.</p>
+    <p class="hero-actions"><a class="btn" href="/book">Book a visit</a> <a class="link-arrow" href="/services">See treatments &amp; prices</a></p>
+  </div>
+  <figure class="hero-media">
+    <img src="/static/img/hero-home.jpg" alt="A calm BrightSmile treatment room with a sage dental chair and tall garden windows" width="1800" height="1350">
+  </figure>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>What we do</h2><a class="link-arrow" href="/services">All treatments</a></div>
+  <div class="card-grid">
+    {% for s in services %}
+    <a class="card service-card" href="/services/{{ s.slug }}">
+      <img src="{{ s.image }}" alt="{{ s.image_alt }}" width="800" height="560" loading="lazy">
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.short }}</p>
+      <p class="price">from ₹{{ s.price_from|inr }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section-split">
+  <div>
+    <h2>Six dentists, six specialities</h2>
+    <p>Instead of one dentist who does everything, you see the person who does your treatment every day: an endodontist for root canals, an orthodontist for aligners, a paediatric dentist for your children.</p>
+    <a class="link-arrow" href="/doctors">Meet the dentists</a>
+  </div>
+  <ul class="doctor-strip">
+    {% for d in doctors %}
+    <li><a href="/doctors/{{ d.slug }}"><img src="{{ d.photo }}" alt="{{ d.photo_alt }}" width="160" height="160" loading="lazy"><span>{{ d.name }}</span><small>{{ d.role }}</small></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+{% if features.reviews_widget %}
+<section class="section reviews" id="reviews" data-endpoint="/api/reviews">
+  <div class="section-head"><h2>What patients say</h2><p class="reviews-summary" data-reviews-summary></p></div>
+  <div class="review-list" data-reviews-list aria-live="polite"></div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="section-head"><h2>Our clinics</h2><a class="link-arrow" href="/locations">Hours &amp; directions</a></div>
+  <div class="card-grid three">
+    {% for b in branches %}
+    <a class="card" href="/locations/{{ b.slug }}">
+      <img src="{{ b.image }}" alt="{{ b.image_alt }}" width="800" height="560" loading="lazy">
+      <h3>{{ b.name }}</h3><p>{{ b.address }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Notes from the chair</h2><a class="link-arrow" href="/blog">All notes</a></div>
+  <div class="card-grid three">
+    {% for p in posts %}
+    <a class="card" href="/blog/{{ p.slug }}"><h3>{{ p.title }}</h3><p>{{ p.excerpt }}</p></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="callout">
+  <h2>In pain right now?</h2>
+  <p>We keep emergency slots open every day. <a href="/emergency-care">Here's what to do and who to call.</a></p>
+</section>
+{% endblock %}

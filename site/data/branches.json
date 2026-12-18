@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "koregaon-park",
+    "name": "Koregaon Park",
+    "address": "12 Lane 6, North Main Road, Koregaon Park, Pune 411001",
+    "phone": "+91 20 6720 4410",
+    "phone_href": "+912067204410",
+    "hours": [
+      [
+        "Mon–Fri",
+        "09:30–19:30"
+      ],
+      [
+        "Saturday",
+        "09:30–15:00"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "open": "09:30",
+    "close": "19:30",
+    "image": "/static/img/branches/koregaon-park.jpg",
+    "image_alt": "The two-storey BrightSmile Koregaon Park clinic among trees on Lane 6",
+    "notes": "Our original clinic. Street parking on Lane 6; the lane is one-way from North Main Road.",
+    "landmark": "Opposite the Lane 6 garden"
+  },
+  {
+    "slug": "baner",
+    "name": "Baner",
+    "address": "2nd floor, Sai Vihar, Baner Road, Pune 411045",
+    "phone": "+91 20 6720 4420",
+    "phone_href": "+912067204420",
+    "hours": [
+      [
+        "Mon–Sat",
+        "10:00–20:00"
+      ],
+      [
+        "Sunday",
+        "10:00–13:00 (emergencies)"
+      ]
+    ],
+    "open": "10:00",
+    "close": "20:00",
+    "image": "/static/img/branches/baner.jpg",
+    "image_alt": "Waiting lounge at BrightSmile Baner with sage sofas and garden-facing windows",
+    "notes": "Lift access and basement parking. Our surgical and endodontic centre.",
+    "landmark": "Above the pharmacy, near Baner bus stop"
+  },
+  {
+    "slug": "kothrud",
+    "name": "Kothrud",
+    "address": "Shop 4, Mayur Colony, Karve Road, Kothrud, Pune 411038",
+    "phone": "+91 20 6720 4430",
+    "phone_href": "+912067204430",
+    "hours": [
+      [
+        "Mon–Fri",
+        "09:00–18:30"
+      ],
+      [
+        "Saturday",
+        "09:00–14:00"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "open": "09:00",
+    "close": "18:30",
+    "image": "/static/img/branches/kothrud.jpg",
+    "image_alt": "Glass-fronted entrance of the BrightSmile Kothrud clinic with potted plants",
+    "notes": "Ground floor, step-free. Home of our children's dentistry room.",
+    "landmark": "Next to Mayur Colony post office"
+  }
+]

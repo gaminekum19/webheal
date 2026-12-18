@@ -1,0 +1,22 @@
+# Runbook for the BrightSmile site. The healing agent reads this file to learn
+# how to start the site, where its logs are, and how to rebuild derived data.
+service:
+  start: python app.py
+  health: /healthz
+  log: logs/server.log
+  pid_file: run/site.pid
+
+# Files the site generates from other files. If one is corrupt, rebuild it.
+derived:
+  - endpoint: /api/reviews
+    file: data/cache/reviews_feed.json
+    rebuild: python manage.py rebuild-reviews-cache
+    source: data/reviews.json
+
+# Where page content comes from, so the agent knows which files it may edit.
+content:
+  data: data/
+  templates: templates/
+  static: static/
+  config: config.yaml       # read at startup: restart after editing
+  code: ["app.py", "booking.py"]  # restart after editing

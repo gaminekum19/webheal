@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="detail">
+  <header class="page-head"><p class="eyebrow">Appointments</p><h1>Book a visit</h1>
+  <p class="lede">Choose a clinic, a treatment and a time. We'll call to confirm within two working hours.</p></header>
+  <form method="post" class="form booking-form" novalidate data-slots-endpoint="/api/slots">
+    <div class="field"><label for="branch">Clinic</label>
+      <select id="branch" name="branch">{% for b in branches %}<option value="{{ b.slug }}" {% if b.slug == branch.slug %}selected{% endif %}>{{ b.name }}</option>{% endfor %}</select>
+      {% if errors.branch %}<p class="error">{{ errors.branch }}</p>{% endif %}</div>
+    <div class="field"><label for="service">Treatment</label>
+      <select id="service" name="service"><option value="">Choose…</option>{% for s in services %}<option value="{{ s.slug }}" {% if form.service == s.slug or request.args.service == s.slug %}selected{% endif %}>{{ s.name }} ({{ s.duration_min }} min)</option>{% endfor %}</select>
+      {% if errors.service %}<p class="error">{{ errors.service }}</p>{% endif %}</div>
+    <div class="field"><label for="day">Date</label>
+      <input type="date" id="day" name="day" value="{{ day }}" min="{{ min_day }}" max="{{ max_day }}"></div>
+    <fieldset class="field slots"><legend>Time</legend>
+      <div class="slot-grid" data-slot-grid>
+        {% for t in slots %}<label class="slot"><input type="radio" name="slot" value="{{ t }}" {% if form.slot == t %}checked{% endif %}><span>{{ t }}</span></label>{% else %}<p class="muted">No free slots that day. Try another date or call us.</p>{% endfor %}
+      </div>
+      {% if errors.slot %}<p class="error">{{ errors.slot }}</p>{% endif %}</fieldset>
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" value="{{ form.name }}">
+      {% if errors.name %}<p class="error">{{ errors.name }}</p>{% endif %}</div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="98220 12345" value="{{ form.phone }}">
+      {% if errors.phone %}<p class="error">{{ errors.phone }}</p>{% endif %}</div>
+    <div class="field"><label for="email">Email <span class="muted">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email" value="{{ form.email }}"></div>
+    <button class="btn" type="submit">Request appointment</button>
+  </form>
+</section>
+{% endblock %}

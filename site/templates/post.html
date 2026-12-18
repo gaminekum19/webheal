@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail post">
+  <header class="page-head"><p class="eyebrow"><a href="/blog">Notes</a> · {{ p.date|nicedate }}</p><h1>{{ p.title }}</h1>
+  {% if author %}<p class="byline">By <a href="/doctors/{{ author.slug }}">{{ author.name }}</a>, {{ author.role }}</p>{% endif %}</header>
+  <figure class="wide"><img src="{{ p.image }}" alt="{{ p.image_alt }}" width="1200" height="840"></figure>
+  <div class="prose">{{ p.body|safe }}</div>
+</article>
+{% endblock %}

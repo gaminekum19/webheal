@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail">
+  <header class="page-head">
+    <p class="eyebrow"><a href="/services">Treatments</a></p>
+    <h1>{{ s.name }}</h1>
+    <p class="lede">{{ s.intro }}</p>
+    <dl class="facts">
+      <div><dt>Starting price</dt><dd>₹{{ s.price_from|inr }}</dd></div>
+      <div><dt>Appointment</dt><dd>{{ s.duration_min }} minutes</dd></div>
+      <div><dt>Availability</dt><dd>up to {{ slots_per_day }} slots a day</dd></div>
+    </dl>
+  </header>
+  <figure class="wide"><img src="{{ s.image }}" alt="{{ s.image_alt }}" width="1200" height="840"></figure>
+  <div class="prose">
+    {% for para in s.body %}<p>{{ para }}</p>{% endfor %}
+    <h2>Questions people ask</h2>
+    {% for q, a in s.faqs %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+  </div>
+  {% if doctors %}
+  <aside class="who">
+    <h2>Who you'll see</h2>
+    {% for d in doctors %}<a class="mini-doc" href="/doctors/{{ d.slug }}"><img src="{{ d.photo }}" alt="{{ d.photo_alt }}" width="96" height="96"><span>{{ d.name }}<small>{{ d.role }}</small></span></a>{% endfor %}
+  </aside>
+  {% endif %}
+  <p><a class="btn" href="/book?service={{ s.slug }}">Book {{ s.name|lower }}</a></p>
+</article>
+{% endblock %}

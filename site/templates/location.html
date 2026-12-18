@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail">
+  <header class="page-head"><p class="eyebrow"><a href="/locations">Clinics</a></p><h1>BrightSmile {{ b.name }}</h1><p class="lede">{{ b.address }}</p></header>
+  <figure class="wide"><img src="{{ b.image }}" alt="{{ b.image_alt }}" width="1200" height="840"></figure>
+  <div class="two-col">
+    <div>
+      <h2>Opening hours</h2>
+      <table class="hours">{% for day, time in b.hours %}<tr><th>{{ day }}</th><td>{{ time }}</td></tr>{% endfor %}</table>
+      <p><a href="tel:{{ b.phone_href }}">{{ b.phone }}</a></p>
+    </div>
+    <div>
+      <h2>Getting here</h2><p>{{ b.landmark }}. {{ b.notes }}</p>
+    </div>
+  </div>
+  <h2>Dentists at {{ b.name }}</h2>
+  <div class="who">{% for d in doctors %}<a class="mini-doc" href="/doctors/{{ d.slug }}"><img src="{{ d.photo }}" alt="{{ d.photo_alt }}" width="96" height="96"><span>{{ d.name }}<small>{{ d.role }}</small></span></a>{% endfor %}</div>
+  <p><a class="btn" href="/book?branch={{ b.slug }}">Book at {{ b.name }}</a></p>
+</article>
+{% endblock %}

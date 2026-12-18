@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "dental-checkup-and-cleaning",
+    "name": "Check-up & Cleaning",
+    "short": "A proper 45-minute check-up, scaling and polish. No rushing, no upselling.",
+    "price_from": 900,
+    "duration_min": 45,
+    "image": "/static/img/services/checkup.jpg",
+    "image_alt": "Mouth mirror and probe laid on a linen cloth beside a sage cup, ready for a check-up",
+    "intro": "Most problems we treat started as something small that nobody looked at for two years. A check-up here takes 45 minutes because we actually look: every tooth, your gums, your bite, and an X-ray only if we need one.",
+    "body": [
+      "We start by asking what's bothering you, even if it's nothing. Then a full examination with intraoral photos you can see on the screen, gum pocket measurements, and scaling to remove tartar that brushing can't reach.",
+      "You leave with a short written plan: what's fine, what to watch, and what (if anything) needs treatment, with prices. There is no pressure to book anything that day."
+    ],
+    "faqs": [
+      [
+        "How often should I come?",
+        "Every six months for most adults. If you have gum disease or a lot of fillings, every three to four months."
+      ],
+      [
+        "Does scaling damage enamel?",
+        "No. Ultrasonic scaling removes hardened tartar, not tooth structure. Sensitivity after a deep clean usually settles in a few days."
+      ]
+    ]
+  },
+  {
+    "slug": "teeth-whitening",
+    "name": "Teeth Whitening",
+    "short": "In-clinic and take-home whitening, planned around your sensitivity and your fillings.",
+    "price_from": 8500,
+    "duration_min": 60,
+    "image": "/static/img/services/whitening.jpg",
+    "image_alt": "Tooth shade guide fanned out on a stone counter",
+    "intro": "Whitening works well on natural teeth and not at all on crowns or fillings. We check that first, so you don't end up with a bright smile and one grey front tooth.",
+    "body": [
+      "In-clinic whitening takes about an hour and uses a professional-strength gel with a protective barrier for your gums. Take-home trays are custom-made and give a gentler, steadier result over two weeks.",
+      "We record your starting shade on a VITA guide and photograph it, so you can see the real change rather than guessing."
+    ],
+    "faqs": [
+      [
+        "How long does whitening last?",
+        "Usually one to three years, depending on tea, coffee, paan and smoking. A top-up with your trays keeps it going."
+      ],
+      [
+        "Will it make my teeth sensitive?",
+        "Some people feel mild sensitivity for 24 to 48 hours. We use a desensitising gel before and after."
+      ]
+    ]
+  },
+  {
+    "slug": "root-canal-treatment",
+    "name": "Root Canal Treatment",
+    "short": "Single-visit root canals under a microscope, done by an endodontist.",
+    "price_from": 6500,
+    "duration_min": 90,
+    "image": "/static/img/services/root-canal.jpg",
+    "image_alt": "Dental operating microscope next to the treatment chair in a bright surgery",
+    "intro": "A root canal has a reputation it no longer deserves. With good anaesthesia and a rotary system, most of our patients say it felt like a long filling.",
+    "body": [
+      "Dr. Arjun Deshpande treats canals under a dental operating microscope, which helps find the extra canals that cause most failed root canals. Most molars are finished in one visit of about 90 minutes.",
+      "After the canal is sealed the tooth needs a crown within a few weeks. We'll explain metal-free and metal-ceramic options and their prices before you decide."
+    ],
+    "faqs": [
+      [
+        "Can't you just pull the tooth?",
+        "You can, but a missing tooth lets neighbours drift and usually costs more to replace later. Saving it is almost always the better deal."
+      ],
+      [
+        "How long does the pain last afterwards?",
+        "Mild tenderness when biting for two to three days is normal. Painkillers are rarely needed beyond that."
+      ]
+    ]
+  },
+  {
+    "slug": "dental-implants",
+    "name": "Dental Implants",
+    "short": "Planned on a 3D CBCT scan, placed by a prosthodontist who also designs the final tooth.",
+    "price_from": 32000,
+    "duration_min": 60,
+    "image": "/static/img/services/implants.jpg",
+    "image_alt": "Titanium dental implant with a ceramic crown resting on a stone surface",
+    "intro": "An implant is three things: the screw, the connector and the crown. Most implant problems come from planning them separately. Dr. Meera Kulkarni plans all three together on a 3D scan before anything is placed.",
+    "body": [
+      "The first visit is a consultation and CBCT scan to check bone height and nerve position. The implant is placed under local anaesthesia, then left to fuse with the bone for about three months before the final crown is fitted.",
+      "We use Straumann and Osstem systems and give you the implant card with batch numbers for your records."
+    ],
+    "faqs": [
+      [
+        "Am I too old for implants?",
+        "Age matters less than bone and general health. We've placed implants for patients in their eighties."
+      ],
+      [
+        "Is diabetes a problem?",
+        "Well-controlled diabetes is fine. We'll ask for a recent HbA1c before surgery."
+      ]
+    ]
+  },
+  {
+    "slug": "clear-aligners",
+    "name": "Clear Aligners",
+    "short": "Nearly invisible aligners for crowding and gaps, with a 3D preview before you commit.",
+    "price_from": 65000,
+    "duration_min": 45,
+    "image": "/static/img/services/aligners.jpg",
+    "image_alt": "Clear aligner trays beside their sage-green case",
+    "intro": "Aligners are a good fit for mild to moderate crowding, gaps and some bite problems. They are not magic, and we'll tell you honestly if braces would do a better job for your case.",
+    "body": [
+      "We scan your teeth digitally (no gooey impressions) and show you a 3D simulation of how they'll move, stage by stage. You see the expected end result and the number of trays before paying anything.",
+      "Treatment usually takes 6 to 18 months with a check-in every six to eight weeks at any of our three branches."
+    ],
+    "faqs": [
+      [
+        "How many hours a day do I wear them?",
+        "Twenty to twenty-two. They come out only to eat and brush."
+      ],
+      [
+        "Are aligners cheaper than braces?",
+        "Usually a little more expensive. The cost depends on the number of trays your case needs."
+      ]
+    ]
+  },
+  {
+    "slug": "childrens-dentistry",
+    "name": "Children's Dentistry",
+    "short": "A paediatric dentist, a calmer room, and first visits that are mostly about trust.",
+    "price_from": 700,
+    "duration_min": 30,
+    "image": "/static/img/services/kids.jpg",
+    "image_alt": "Paediatric dentist chatting with a smiling boy in the dental chair",
+    "intro": "A child's first dental visit should be boring in the best way. Dr. Farah Sheikh spends most of it letting them sit in the chair, count their teeth and press the buttons.",
+    "body": [
+      "We see children from their first tooth. Visits cover cleaning, fluoride varnish, pit and fissure sealants, and gentle fillings when needed, with parents in the room.",
+      "For anxious children we go slowly over several short visits rather than forcing treatment in one."
+    ],
+    "faqs": [
+      [
+        "When should my child first see a dentist?",
+        "Around their first birthday, or within six months of the first tooth."
+      ],
+      [
+        "Are milk-teeth cavities worth treating?",
+        "Yes. Infected milk teeth can hurt, affect eating and damage the adult teeth forming underneath."
+      ]
+    ]
+  },
+  {
+    "slug": "gum-treatment",
+    "name": "Gum Treatment",
+    "short": "Deep cleaning and long-term care for bleeding gums, bad breath and loose teeth.",
+    "price_from": 2500,
+    "duration_min": 60,
+    "image": "/static/img/services/gums.jpg",
+    "image_alt": "Periodontal instruments and scaler laid out on a treatment tray",
+    "intro": "Bleeding when you brush isn't normal, even if it's common. It's usually the first sign of gum disease, which is also the most common reason adults lose teeth.",
+    "body": [
+      "Dr. Sneha Patil measures the gum pockets around every tooth and charts them, so we can compare at each visit. Treatment ranges from deep cleaning (root planing) to minor gum surgery for advanced cases.",
+      "Gum disease is managed, not cured, so we'll agree a maintenance schedule with you."
+    ],
+    "faqs": [
+      [
+        "Is deep cleaning painful?",
+        "We numb the area, so it isn't. Gums may be tender for a day or two."
+      ],
+      [
+        "Can loose teeth tighten again?",
+        "Sometimes, once the inflammation settles. It depends on how much bone support is left."
+      ]
+    ]
+  },
+  {
+    "slug": "wisdom-tooth-removal",
+    "name": "Wisdom Tooth Removal",
+    "short": "Surgical extractions by an oral surgeon, with a clear plan for the week after.",
+    "price_from": 4500,
+    "duration_min": 60,
+    "image": "/static/img/services/wisdom.jpg",
+    "image_alt": "Panoramic X-ray of a patient's teeth on the consulting room monitor",
+    "intro": "Not every wisdom tooth needs to come out. The ones that do are usually impacted, partly erupted and repeatedly infected, or pushing on the tooth in front.",
+    "body": [
+      "Dr. Rohan Joshi reviews an OPG X-ray (and a CBCT for teeth close to the nerve) before deciding. Most extractions take 30 to 45 minutes under local anaesthesia.",
+      "You go home with written aftercare instructions, a soft-food list and a direct number to call if anything feels wrong."
+    ],
+    "faqs": [
+      [
+        "How long is recovery?",
+        "Swelling peaks on day two or three and settles within a week for most people."
+      ],
+      [
+        "Can I take all four out at once?",
+        "Often yes, though many patients prefer one side at a time so they can still chew."
+      ]
+    ]
+  }
+]

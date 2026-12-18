@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail">
+  <header class="page-head"><p class="eyebrow">About</p><h1>{{ page.h1 }}</h1></header>
+  <figure class="wide"><img src="/static/img/about-clinic.jpg" alt="The original two-chair BrightSmile clinic on Lane 6, Koregaon Park" width="1200" height="840"></figure>
+  <div class="prose">{{ page.body|safe }}
+    <h2>How we work</h2>
+    <ol><li>Appointments are long enough to explain things.</li><li>Every plan is written down with the price.</li><li>We'd rather save a tooth than replace it.</li></ol>
+  </div>
+</article>
+{% endblock %}

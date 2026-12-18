@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "about",
+    "title": "About BrightSmile",
+    "h1": "A small clinic that grew slowly, on purpose",
+    "template": "page_about.html",
+    "description": "How BrightSmile Dental started in Koregaon Park in 2009, and the rules we still work by across our three Pune clinics.",
+    "body": "<p>BrightSmile started in 2009 as two chairs and a waiting bench on Lane 6, Koregaon Park. Dr. Meera Kulkarni had one rule: nobody gets rushed. Appointments were longer than anywhere else in the city, and patients noticed.</p><p>We now have three clinics and six dentists, each of whom does a narrow set of things well. We still book long appointments, still send written treatment plans with prices, and still pick up the phone ourselves.</p>"
+  },
+  {
+    "slug": "emergency-care",
+    "title": "Emergency Dental Care",
+    "h1": "Dental emergency? Here's who to call",
+    "template": "page.html",
+    "description": "Severe toothache, swelling, a knocked-out or broken tooth: what to do right now and which BrightSmile branch to call in Pune.",
+    "body": "<p><strong>Call first, then come in.</strong> We keep two emergency slots open every day at each branch, and Baner opens on Sunday mornings for emergencies.</p><ul><li><strong>Knocked-out tooth:</strong> keep it in milk and come in within 30 minutes.</li><li><strong>Facial swelling with fever:</strong> come in the same day. If swelling affects breathing or swallowing, go to a hospital emergency department.</li><li><strong>Broken filling or crown:</strong> usually not urgent; book the next available slot.</li></ul><p>Koregaon Park: <a href=\"tel:+912067204410\">+91 20 6720 4410</a> · Baner: <a href=\"tel:+912067204420\">+91 20 6720 4420</a> · Kothrud: <a href=\"tel:+912067204430\">+91 20 6720 4430</a></p>"
+  },
+  {
+    "slug": "payments-and-insurance",
+    "title": "Payments & Insurance",
+    "h1": "Prices, payments and insurance",
+    "template": "page.html",
+    "description": "What BrightSmile charges, how you can pay (UPI, card, EMI) and which dental insurance and TPA claims we help with.",
+    "body": "<p>Every treatment plan comes in writing with the price before we start. We accept UPI, cards and cash, and offer no-cost EMI over 3 to 9 months on treatments above ₹20,000.</p><p>Most Indian health policies don't cover routine dentistry, but many cover accidental injury and surgical extractions. We'll prepare the paperwork for your claim.</p>"
+  }
+]

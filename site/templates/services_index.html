@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head"><p class="eyebrow">Treatments</p><h1>Treatments &amp; starting prices</h1>
+<p class="lede">Every plan comes in writing with the full price before we start. These are starting prices; your plan may differ.</p></header>
+<div class="service-list">
+  {% for s in services %}
+  <a class="service-row" href="/services/{{ s.slug }}">
+    <img src="{{ s.image }}" alt="{{ s.image_alt }}" width="800" height="560" loading="lazy">
+    <div><h2>{{ s.name }}</h2><p>{{ s.short }}</p></div>
+    <p class="price">from ₹{{ s.price_from|inr }}<small>{{ s.duration_min }} min</small></p>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

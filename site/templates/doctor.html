@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="detail doctor">
+  <div class="doctor-head">
+    <img src="{{ d.photo }}" alt="{{ d.photo_alt }}" width="600" height="600">
+    <div>
+      <p class="eyebrow"><a href="/doctors">Dentists</a></p>
+      <h1>{{ d.name }}</h1>
+      <p class="role">{{ d.role }}</p>
+      <p>{{ d.quals }} · {{ d.years }} years in practice</p>
+      <p>Speaks {{ d.languages|join(', ') }}</p>
+    </div>
+  </div>
+  <div class="prose">{% for para in d.bio %}<p>{{ para }}</p>{% endfor %}</div>
+  <h2>Treatments</h2>
+  <ul class="pill-list">{% for s in services %}<li><a href="/services/{{ s.slug }}">{{ s.name }}</a></li>{% endfor %}</ul>
+  <h2>Where to find {{ d.name.split()[1] }}</h2>
+  <ul class="pill-list">{% for b in branches %}<li><a href="/locations/{{ b.slug }}">{{ b.name }}</a></li>{% endfor %}</ul>
+  <p><a class="btn" href="/book">Book with {{ d.name }}</a></p>
+</article>
+{% endblock %}

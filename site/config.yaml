@@ -1,0 +1,30 @@
+# BrightSmile Dental Clinic — site configuration
+# Loaded once at startup. Restart the site after editing (python ../sitectl.py restart).
+
+clinic:
+  name: BrightSmile Dental Clinic
+  short_name: BrightSmile
+  tagline: Unhurried dentistry in Pune since 2009
+  phone: "+91 20 6720 4410"
+  phone_href: "+912067204410"
+  whatsapp: "+91 98220 41736"
+  whatsapp_href: "919822041736"
+  email: hello@brightsmile-dental.in
+  city: Pune
+
+site:
+  base_url: http://127.0.0.1:5055
+  port: 5055
+  default_og_image: /static/img/og-default.jpg
+
+booking:
+  slot_minutes: 30
+  lead_time_hours: 2
+  max_days_ahead: 30
+  lunch_break: ["13:30", "14:30"]
+  db_file: clinic.db
+
+features:
+  online_booking: true
+  reviews_widget: true
+  whatsapp_button: true

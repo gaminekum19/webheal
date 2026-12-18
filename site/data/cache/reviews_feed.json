@@ -1,0 +1,55 @@
+{
+  "average": 4.8,
+  "count": 8,
+  "source": "Google Business Profile (synced nightly)",
+  "reviews": [
+    {
+      "author": "Priyanka S.",
+      "branch": "koregaon-park",
+      "rating": 5,
+      "date": "2026-12-02",
+      "text": "Dr. Meera explained my implant plan on a 3D scan and wrote down every cost. No surprises at all, and the crown looks like my own tooth.",
+      "branch_name": "Koregaon Park"
+    },
+    {
+      "author": "Aditya K.",
+      "branch": "baner",
+      "rating": 5,
+      "date": "2026-11-28",
+      "text": "I'd been avoiding a root canal for a year. Dr. Arjun finished it in one sitting and I genuinely felt nothing. Should have come sooner.",
+      "branch_name": "Baner"
+    },
+    {
+      "author": "Nikhil & Rhea",
+      "branch": "kothrud",
+      "rating": 5,
+      "date": "2026-11-20",
+      "text": "Our four-year-old now asks when she can visit 'the crocodile doctor' again. Dr. Farah is unbelievably patient.",
+      "branch_name": "Kothrud"
+    },
+    {
+      "author": "Sameer D.",
+      "branch": "baner",
+      "rating": 4,
+      "date": "2026-11-11",
+      "text": "Wisdom tooth out in 35 minutes. Swelling for three days as they said. Parking was easy. Waiting time was about 15 minutes.",
+      "branch_name": "Baner"
+    },
+    {
+      "author": "Farzana M.",
+      "branch": "koregaon-park",
+      "rating": 5,
+      "date": "2026-11-03",
+      "text": "Aligner treatment with Dr. Ananya. She told me honestly that my case would take 14 months, not the 6 another clinic promised.",
+      "branch_name": "Koregaon Park"
+    },
+    {
+      "author": "Ketaki P.",
+      "branch": "kothrud",
+      "rating": 5,
+      "date": "2026-10-27",
+      "text": "Gums used to bleed every morning. Dr. Sneha showed me the pocket chart, did a deep clean and now it's stopped.",
+      "branch_name": "Kothrud"
+    }
+  ]
+}
