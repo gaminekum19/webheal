@@ -9,8 +9,8 @@ The site is **BrightSmile Dental Clinic**, a Flask app with 34 pages (treatments
 Needs Python 3.10+ on macOS or Linux. Free to run: no API key or account needed.
 
 ```bash
-git clone https://github.com/gaminekum19/webheall.git
-cd webheall
+git clone https://github.com/gaminekum19/webheal.git
+cd webheal
 ./demo.sh
 ```
 
